@@ -1,11 +1,26 @@
-<div align="center">
+# Pro Dent Dental Clinic - Vercel Deployment Guide
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+This project is optimized for deployment on [Vercel](https://vercel.com).
 
-  <h1>Built with AI Studio</h2>
+## Deployment Steps
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. **Push to GitHub/GitLab/Bitbucket**: Ensure your code is in a git repository.
+2. **Import to Vercel**:
+   - Go to the Vercel Dashboard and click "New Project".
+   - Import your repository.
+3. **Configure Project**:
+   - **Framework Preset**: Vercel should automatically detect **Vite**.
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+4. **Environment Variables**:
+   - Add `GEMINI_API_KEY` to the Environment Variables section in Vercel if your app uses AI features.
+5. **Deploy**: Click "Deploy".
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Client-Side Routing
+The project includes a `vercel.json` file that ensures all routes are redirected to `index.html`, which is required for Single Page Applications (SPAs) using `react-router-dom`.
 
-</div>
+## Local Development
+```bash
+npm install
+npm run dev
+```
